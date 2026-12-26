@@ -1,0 +1,10 @@
+data/
+__pycache__/
+acc.txt
+comp.json
+submission.csv
+page.html
+pages.json
+rules_page.html
+/app.js
+/model.json

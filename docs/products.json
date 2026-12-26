@@ -1,0 +1,192 @@
+[
+ {
+  "id": "t1",
+  "cat": "toys",
+  "brand": "KONG",
+  "name": "Classic Dog Toy",
+  "price": 13,
+  "rating": 4.8,
+  "q": [
+   "KONG dog toy",
+   "dog toy"
+  ],
+  "img": "products/t1.jpg"
+ },
+ {
+  "id": "t2",
+  "cat": "toys",
+  "brand": "Chuckit!",
+  "name": "Ultra Ball, 2-pack",
+  "price": 9,
+  "rating": 4.7,
+  "q": "dog tennis ball",
+  "img": "products/t2.jpg"
+ },
+ {
+  "id": "t3",
+  "cat": "toys",
+  "brand": "Nylabone",
+  "name": "DuraChew Bone",
+  "price": 8,
+  "rating": 4.5,
+  "q": [
+   "dog chewing bone",
+   "dog bone"
+  ],
+  "img": "products/t3.jpg"
+ },
+ {
+  "id": "t4",
+  "cat": "toys",
+  "brand": "Cat Dancer",
+  "name": "Wand Toy",
+  "price": 4,
+  "rating": 4.6,
+  "q": [
+   "cat toy",
+   "cat playing"
+  ],
+  "img": "products/t4.jpg"
+ },
+ {
+  "id": "t5",
+  "cat": "toys",
+  "brand": "Outward Hound",
+  "name": "Hide-A-Squirrel Puzzle",
+  "price": 15,
+  "rating": 4.6,
+  "q": "dog plush toy",
+  "img": "products/t5.jpg"
+ },
+ {
+  "id": "f1",
+  "cat": "food",
+  "brand": "Blue Buffalo",
+  "name": "Life Protection, 5 lb",
+  "price": 17,
+  "rating": 4.7,
+  "q": [
+   "dry dog food",
+   "pet food"
+  ],
+  "img": "products/f1.jpg"
+ },
+ {
+  "id": "f2",
+  "cat": "food",
+  "brand": "Purina ONE",
+  "name": "Natural Cat Food, 3.5 lb",
+  "price": 14,
+  "rating": 4.6,
+  "q": [
+   "cat food",
+   "pet food bowl"
+  ],
+  "img": "products/f2.jpg"
+ },
+ {
+  "id": "f3",
+  "cat": "food",
+  "brand": "Fancy Feast",
+  "name": "Wet Cat Food, 12-pack",
+  "price": 9,
+  "rating": 4.8,
+  "q": [
+   "canned pet food",
+   "pet food can"
+  ],
+  "img": "products/f3.jpg"
+ },
+ {
+  "id": "f4",
+  "cat": "food",
+  "brand": "Greenies",
+  "name": "Dental Treats, 12 oz",
+  "price": 15,
+  "rating": 4.8,
+  "q": [
+   "dog treats",
+   "dog snack"
+  ],
+  "img": "products/f4.jpg"
+ },
+ {
+  "id": "f5",
+  "cat": "food",
+  "brand": "Milk-Bone",
+  "name": "Original Biscuits, 24 oz",
+  "price": 6,
+  "rating": 4.7,
+  "q": [
+   "dog biscuit",
+   "dog food",
+   "cookie"
+  ],
+  "img": "products/f5.jpg"
+ },
+ {
+  "id": "a1",
+  "cat": "accessories",
+  "brand": "Frisco",
+  "name": "Orthopedic Pet Bed",
+  "price": 28,
+  "rating": 4.6,
+  "q": [
+   "dog bed",
+   "dog sleeping basket"
+  ],
+  "img": "products/a1.jpg"
+ },
+ {
+  "id": "a2",
+  "cat": "accessories",
+  "brand": "PetSafe",
+  "name": "Easy Walk Harness",
+  "price": 19,
+  "rating": 4.4,
+  "q": [
+   "dog harness",
+   "dog with harness"
+  ],
+  "img": "products/a2.jpg"
+ },
+ {
+  "id": "a3",
+  "cat": "accessories",
+  "brand": "Blue-9",
+  "name": "Reflective Leash, 6 ft",
+  "price": 15,
+  "rating": 4.5,
+  "q": [
+   "dog collar",
+   "leash"
+  ],
+  "img": "products/a3.jpg"
+ },
+ {
+  "id": "a4",
+  "cat": "accessories",
+  "brand": "Frisco",
+  "name": "Slow Feeder Bowl",
+  "price": 12,
+  "rating": 4.5,
+  "q": [
+   "dog bowl"
+  ],
+  "img": "products/a4.jpg",
+  "src": "https://commons.wikimedia.org/wiki/File:Dark_Gray_Slow_Feeder_Dog_Bowl_with_Labyrinth_Pattern.jpg"
+ },
+ {
+  "id": "a5",
+  "cat": "accessories",
+  "brand": "Frisco",
+  "name": "Cat Tree & Scratcher",
+  "price": 34,
+  "rating": 4.6,
+  "q": [
+   "cat tree",
+   "scratching post"
+  ],
+  "img": "products/a5.jpg"
+ }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "andreynztcore/petfinder-pet-of-the-week",
+  "title": "Petfinder Pet Of The Week",
+  "code_file": "petfinder-pet-of-the-week.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "false",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "competition_sources": [],
+  "dataset_sources": [
+    "datuman/petfinder-adoption-tabular-only-tables"
+  ],
+  "kernel_sources": [],
+  "category_ids": []
+}

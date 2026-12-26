@@ -1,0 +1,119 @@
+{
+ "source": "Wikimedia Commons featured pictures (freely licensed)",
+ "dogs": [
+  {
+   "file": "dog00.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Alaskan_Malamute_R_Bartz.jpg"
+  },
+  {
+   "file": "dog01.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Dalmatian_fetching_a_stick.jpg"
+  },
+  {
+   "file": "dog02.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Hausd%C3%BClmen,_Golden_Retriever_--_2022_--_5945.jpg"
+  },
+  {
+   "file": "dog03.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Fawn_and_white_Welsh_Corgi_puppy_standing_on_rear_legs_and_sticking_out_the_tongue.jpg"
+  },
+  {
+   "file": "dog04.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Fireworks_Whippets.jpg"
+  },
+  {
+   "file": "dog05.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Four_dogs_running_at_golden_hour_in_the_countryside_of_Don_Det_Laos.jpg"
+  },
+  {
+   "file": "dog06.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Greenland_467_(35130903436).jpg"
+  },
+  {
+   "file": "dog07.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Greyhound_Racing_2_amk.jpg"
+  },
+  {
+   "file": "dog08.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg"
+  },
+  {
+   "file": "dog09.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Inzell_2017_Kat_A1_ZBYSZEK_Kunert_-9513.jpg"
+  },
+  {
+   "file": "dog10.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Liver_yellow_dog_in_the_water_looking_at_viewer_at_golden_hour_in_Don_Det_Laos.jpg"
+  },
+  {
+   "file": "dog11.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Sara_-_Perro_Pastor_01.jpg"
+  },
+  {
+   "file": "dog12.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Toy_Poodle_wearing_clothes_in_Tokyo.jpg"
+  },
+  {
+   "file": "dog13.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Two_French_bulldogs_swimming_in_life_jackets.jpg"
+  },
+  {
+   "file": "dog14.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Two_puppies_playing_together_one_standing_over_the_other_at_golden_hour_in_Don_Det_Laos.jpg"
+  },
+  {
+   "file": "dog15.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:White_dog_sleeping_on_the_floor_with_puppies_after_nursing_in_Don_Det_Laos.jpg"
+  }
+ ],
+ "cats": [
+  {
+   "file": "cat00.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:BEN_Bengalian_kitten_(4492540155).jpg"
+  },
+  {
+   "file": "cat01.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Calico_cat,_-_Assisi,_Italy.jpg"
+  },
+  {
+   "file": "cat02.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Cat_in_Efremov,_Russia1.jpg"
+  },
+  {
+   "file": "cat03.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg"
+  },
+  {
+   "file": "cat04.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Cat_playing_with_a_lizard.jpg"
+  },
+  {
+   "file": "cat05.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Cat_Sphynx._Kittens._img_11.jpg"
+  },
+  {
+   "file": "cat06.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Felis_catus-black_tabby_cat_on_snow_(cropped).jpg"
+  },
+  {
+   "file": "cat07.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Felis_catus-cat_on_snow_(cropped2).jpg"
+  },
+  {
+   "file": "cat08.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Felis_catus-cat_on_snow.jpg"
+  },
+  {
+   "file": "cat09.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus_lying_on_rice_straw.jpg"
+  },
+  {
+   "file": "cat10.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:June_odd-eyed-cat_cropped.jpg"
+  },
+  {
+   "file": "cat11.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:P%C5%99%C3%ADchovice_-_old_window_and_cat.jpg"
+  }
+ ]
+}
