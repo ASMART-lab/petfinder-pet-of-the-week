@@ -180,17 +180,17 @@ window.openDonate = function (petId, notice = "") {
   $("modal").innerHTML = `
     <div class="mleft">
       ${photoImg(pet, "mimg")}
+      <p class="desc">${esc(pet.Description || "A lovely pet waiting for a home.")}</p>
+    </div>
+    <div class="mright">
       ${notice ? `<div class="adok">${notice}</div>` : ""}
       <h3>Donate to help ${esc(pet.Name)} ${balanceBadge(petId)}</h3>
       <div class="sub">${esc(pet.Breed)} · ${pet.Gender} · ${ageLabel(pet.Age)}</div>
-      <p class="desc">${esc(pet.Description || "A lovely pet waiting for a home.")}</p>
       <div class="amounts">
         ${[3, 5, 10, 25].map(a =>
           `<button class="${a === selAmount ? "sel" : ""}" onclick="pickAmount(this,${a})">$${a}</button>`).join("")}
       </div>
       <button class="btn grad wfull" onclick="pay('${pet.PetID}')">Pay $<span id="payAmt">5</span> (simulated)</button>
-    </div>
-    <div class="mright">
       <button class="btn grad wfull" style="background:linear-gradient(135deg,#ff8a3d,#ffb347)"
               onclick="openMarket('${pet.PetID}')">${IC.gift} Treat ${esc(pet.Name)} — gift marketplace</button>
       <button class="btn ghost light wfull"
