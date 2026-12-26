@@ -110,4 +110,4 @@ since the dataset ships no photos.
 - Live demo: https://asmart-lab.github.io/petfinder-pet-of-the-week/
 - Code: https://github.com/ASMART-lab/petfinder-pet-of-the-week
 - Notebook: https://www.kaggle.com/code/andreynztcore/petfinder-pet-of-the-week
-- Video: <YouTube URL>
+- Video: https://youtu.be/VkrfatwJeQg
