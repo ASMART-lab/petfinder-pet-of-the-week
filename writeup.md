@@ -87,6 +87,20 @@ since the dataset ships no photos.
 - Fairness check worth doing: boost score by breed/state to make sure the
   spotlight doesn't systematically favor certain groups.
 
+## Screenshots
+
+![Hero — Pet of the Week picked by AI, with boost score](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-hero.jpg)
+
+![Live counters (raised, guardians, gifts, model QWK) and the gallery of long-stay pets](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-stats-gallery.jpg)
+
+![Donate modal with amount picker and simulated checkout](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-donate.jpg)
+
+![Simulated rewarded sponsor ad — 5 seconds, $0.10 to the pet's balance](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-sponsor-ad.jpg)
+
+![Reward credited — sponsor added $0.10 to the pet's balance](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-ad-reward.jpg)
+
+![Gift marketplace — real products shipped to the shelter with a photo report](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-marketplace.jpg)
+
 ## Links
 
 - Live demo: https://asmart-lab.github.io/petfinder-pet-of-the-week/
