@@ -95,6 +95,10 @@ since the dataset ships no photos.
 
 ![Donate modal with amount picker and simulated checkout](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-donate.jpg)
 
+![The same donate modal in landscape — the photo adapts to the description, nothing scrolls](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-donate-landscape.jpg)
+
+![Guardian subscription — $5/month recurring support until adoption](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-guardian.jpg)
+
 ![Simulated rewarded sponsor ad — 5 seconds, $0.10 to the pet's balance](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-sponsor-ad.jpg)
 
 ![Reward credited — sponsor added $0.10 to the pet's balance](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-ad-reward.jpg)
