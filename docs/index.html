@@ -108,7 +108,8 @@
   .modal.wide .mimg { flex:1 1 auto; min-height:0; height:auto; max-height:none; }
   @media (max-width:700px) {
     .modal.wide { flex-direction:column; max-width:420px; overflow-y:auto; }
-    .modal.wide .mleft { display:block; }
+    .modal.wide .mleft { display:block; flex:none; }
+    .modal.wide .mright { flex:none; }
     .modal.wide .mleft, .modal.wide .mright { overflow:visible; }
     .modal.wide .mimg { flex:none; height:170px; max-height:32vh; max-height:32dvh; }
   }
