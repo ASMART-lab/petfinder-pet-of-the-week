@@ -56,6 +56,6 @@
 - [x] Фото питомцев унифицированы 600x450, SVG-иконки вместо эмодзи, serve.sh для запуска
 - [x] Kaggle Notebook опубликован: kaggle.com/code/andreynztcore/petfinder-pet-of-the-week (QWK 0.2804)
 - [x] Writeup-черновик writeup.md (~640 слов)
-- [ ] GitHub-репо, деплой на Pages — ЖДЁТ логин GitHub Андрея
+- [x] GitHub-репо + деплой демо на GitHub Pages (ASMART-lab/petfinder-pet-of-the-week)
 - [ ] Writeup + скриншоты + видео
 - [ ] Финальная проверка и сабмит (дедлайн 28.02.2027)
