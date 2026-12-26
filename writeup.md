@@ -1,7 +1,5 @@
 # Pet of the Week — AI spotlight that fundraises for overlooked pets
 
-**Kaggle «AI Fur Good» hackathon writeup (draft, ~check word count before submit)**
-
 ## The problem
 
 On PetFinder.my, thousands of pets wait months for adoption while a lucky few
