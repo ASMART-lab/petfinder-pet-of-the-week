@@ -26,7 +26,9 @@ photo updates for the guardian, auto-cancel on adoption.
   and the donor gets a **photo report** on hand-over.
 - In production the checkout hooks into a payment provider (Stripe/Billplz
   for Malaysia); funds are routed to the pet's shelter/rescuer account, minus
-  payment fees (~3%). A small platform fee (5%) can cover operations later.
+  payment fees (~3%). An optional platform fee (max 5%, off by default) can
+  cover operations later — it would only ever come out of the donation flow,
+  never billed to the shelter, so the $0/month claim holds with or without it.
 - In this demo all payments and ads are **simulated** — no real charges;
   counters live in the browser (localStorage).
 
@@ -80,10 +82,12 @@ keeping an inference server alive.
 - Inference: in the user's browser — **$0**
 - Payment fees only when money actually moves (~3% of donations, paid out of
   the donation flow)
-- Total: **~$0 / month fixed** vs expected revenue at 1–3% donate conversion
-  × $5 average = **$50–150 / 1,000 users**, plus sponsor ad views
-  (~$10–30 CPM on rewarded video) and marketplace margin on gifts.
-  The unit economics work from day one.
+- Total: **~$0 / month fixed**. Revenue hypothesis (to be validated in a
+  pilot): at a donate conversion of 0.5–2% (published charity-flow
+  benchmarks) × $5 average gift = **$25–100 / 1,000 users**, plus sponsor ad
+  views (~$10–30 CPM on rewarded video) and marketplace margin on gifts.
+  Even at the low end the unit economics work from day one, because the
+  fixed cost is zero.
 
 ## Impact
 
@@ -109,8 +113,11 @@ We audited who the weekly spotlight picks, using the exported model on all
 - Long-stayers (31+ days) score **1.2–1.4× higher** mean boost than same-day
   pets — the model separates them on tabular features alone.
 - Pets that truly waited 31+ days are ~50% of all listings but take **85% of
-  the weekly spotlight** (top-100 boost score) — a 1.7× attention lift over a
-  popularity-style feed, exactly the inversion the project exists for.
+  the weekly spotlight** (share of slots in the top-100 by boost score) — a
+  1.7× attention lift over a popularity-style feed. The two numbers measure
+  different things on purpose: the mean-boost ratio compares average scores,
+  while the 85% is a share of the top slots, which is non-linear by design —
+  exactly the inversion the project exists for.
 
 ## Distribution: widget + weekly digest
 
@@ -123,6 +130,9 @@ it to where adopters already are:
   files, runs the boost model **in the visitor's browser**, and links to the
   pet's donation page. A shelter can pin its own pet via `data-pet`.
   Demo: [widget-demo.html](https://asmart-lab.github.io/petfinder-pet-of-the-week/widget-demo.html).
+  Zero-budget acquisition channel: the weekly digest itself carries the
+  widget snippet, so every shelter on the mailing list can copy it from the
+  email — no marketing spend needed.
 - **Weekly email digest** (`digest.py`): renders a ready-to-send
   table-based HTML email — "Pets near you who keep being skipped" — with the
   top-5 long-stayers, boost scores and donate links. Runs as a cron job on a
@@ -165,7 +175,10 @@ We checked whether the spotlight systematically favors certain groups
 - Linear model on tabular features; image embeddings (PetFinder provided
   photos) and text embeddings would likely lift QWK, at the cost of a heavier
   bundle — a size/quality tradeoff we can revisit with quantization.
-- No real shelter onboarding or payment KYC in the demo.
+- No real shelter onboarding or payment KYC in the demo. In production,
+  payouts would go only to shelter accounts verified by the payment
+  provider's standard merchant KYC, and every donation links to a specific
+  pet's page with photo reports, so donors can trace where the money went.
 - Fairness: add per-state rotation quotas (see audit above) and repeat the
   audit after every retrain — it is a one-command script, so it can run in CI.
 
