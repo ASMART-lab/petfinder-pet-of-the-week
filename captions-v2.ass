@@ -1,0 +1,32 @@
+[Script Info]
+Title: Pet of the Week demo captions v2
+ScriptType: v4.00+
+PlayResX: 848
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Top,DejaVu Sans,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&HE6141414,-1,0,0,0,100,100,0,0,3,14,0,8,30,30,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:05.50,Top,,0,0,0,,Pet of the Week: the AI model picks\Nthe pet most likely to be overlooked
+Dialogue: 0,0:00:05.50,0:00:11.00,Top,,0,0,0,,One-tap donation to the pet's shelter fund\N(all payments simulated)
+Dialogue: 0,0:00:11.00,0:00:17.50,Top,,0,0,0,,Rewarded sponsor ad: a completed view\Ndonates $0.10 — paid by the sponsor
+Dialogue: 0,0:00:17.50,0:00:21.00,Top,,0,0,0,,The pet's balance updates instantly
+Dialogue: 0,0:00:21.00,0:00:33.00,Top,,0,0,0,,Guardian circle: the pet's supporters\Nmeet and chat on its wall
+Dialogue: 0,0:00:33.00,0:00:42.00,Top,,0,0,0,,The circle coordinates — shelter visits,\Ngift splitting, new friends
+Dialogue: 0,0:00:42.00,0:00:50.50,Top,,0,0,0,,Gift marketplace: real items\Nshipped straight to the shelter
+Dialogue: 0,0:00:50.50,0:00:57.00,Top,,0,0,0,,Ordered — the donor gets a photo report\Nwhen the shelter hands over the gift
+Dialogue: 0,0:00:57.00,0:01:06.00,Top,,0,0,0,,Live counters: raised this week, guardians,\Ngifts — and the model's QWK score
+Dialogue: 0,0:01:06.00,0:01:15.00,Top,,0,0,0,,Every long-stay pet gets the same flow —\Nthis is Lyla, boost score 81%
+Dialogue: 0,0:01:15.00,0:01:21.00,Top,,0,0,0,,Guardian subscription: $5/month until adoption,\Nweekly photo updates for the guardian
+Dialogue: 0,0:01:21.00,0:01:30.00,Top,,0,0,0,,Joining makes you a guardian —\Nand a member of the pet's circle
+Dialogue: 0,0:01:30.00,0:01:42.00,Top,,0,0,0,,Say hi to the circle…
+Dialogue: 0,0:01:42.00,0:01:51.00,Top,,0,0,0,,…and the circle answers
+Dialogue: 0,0:01:51.00,0:01:54.00,Top,,0,0,0,,Every pet can be supported:\Ndonate, subscribe, treat
+Dialogue: 0,0:01:54.00,0:01:58.50,Top,,0,0,0,,Sponsors join too — billed\Nper completed rewarded view
+Dialogue: 0,0:01:58.50,0:02:02.50,Top,,0,0,0,,Funds land on the pet's balance at the shelter
+Dialogue: 0,0:02:02.50,0:02:05.90,Top,,0,0,0,,Pet of the Week — the spotlight\Nevery overlooked pet deserves

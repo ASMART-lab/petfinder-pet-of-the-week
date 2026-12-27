@@ -1,0 +1,85 @@
+1
+00:00:00,300 --> 00:00:05,500
+Pet of the Week: the AI model picks
+the pet most likely to be overlooked
+
+2
+00:00:05,500 --> 00:00:11,000
+One-tap donation to the pet's shelter fund
+(all payments simulated)
+
+3
+00:00:11,000 --> 00:00:17,500
+Rewarded sponsor ad: a completed view
+donates $0.10 — paid by the sponsor
+
+4
+00:00:17,500 --> 00:00:21,000
+The pet's balance updates instantly
+
+5
+00:00:21,000 --> 00:00:33,000
+Guardian circle: the pet's supporters
+meet and chat on its wall
+
+6
+00:00:33,000 --> 00:00:42,000
+The circle coordinates — shelter visits,
+gift splitting, new friends
+
+7
+00:00:42,000 --> 00:00:50,500
+Gift marketplace: real items
+shipped straight to the shelter
+
+8
+00:00:50,500 --> 00:00:57,000
+Ordered — the donor gets a photo report
+when the shelter hands over the gift
+
+9
+00:00:57,000 --> 00:01:06,000
+Live counters: raised this week, guardians,
+gifts — and the model's QWK score
+
+10
+00:01:06,000 --> 00:01:15,000
+Every long-stay pet gets the same flow —
+this is Lyla, boost score 81%
+
+11
+00:01:15,000 --> 00:01:21,000
+Guardian subscription: $5/month until adoption,
+weekly photo updates for the guardian
+
+12
+00:01:21,000 --> 00:01:30,000
+Joining makes you a guardian —
+and a member of the pet's circle
+
+13
+00:01:30,000 --> 00:01:42,000
+Say hi to the circle…
+
+14
+00:01:42,000 --> 00:01:51,000
+…and the circle answers
+
+15
+00:01:51,000 --> 00:01:54,000
+Every pet can be supported:
+donate, subscribe, treat
+
+16
+00:01:54,000 --> 00:01:58,500
+Sponsors join too — billed
+per completed rewarded view
+
+17
+00:01:58,500 --> 00:02:02,500
+Funds land on the pet's balance at the shelter
+
+18
+00:02:02,500 --> 00:02:05,900
+Pet of the Week — the spotlight
+every overlooked pet deserves
