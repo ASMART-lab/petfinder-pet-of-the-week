@@ -171,21 +171,29 @@ We checked whether the spotlight systematically favors certain groups
 
 ## Screenshots
 
-![Hero — Pet of the Week picked by AI, with boost score](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-hero.jpg)
+![Search and filters — find a pet who needs you, dogs/cats chips](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-search.jpg)
 
-![Live counters (raised, guardians, gifts, model QWK) and the gallery of long-stay pets](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-stats-gallery.jpg)
+![Hero — Pet of the Week picked by AI, boost score 83% with the predicted outcome](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-hero.jpg)
 
-![Donate modal with amount picker and simulated checkout](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-donate.jpg)
+![Gallery — other long-stay pets, each with its boost score and "likely to be overlooked" flag](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-gallery.jpg)
 
-![The same donate modal in landscape — the photo adapts to the description, nothing scrolls](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-donate-landscape.jpg)
+![Donate modal — amount picker, live balance, simulated checkout](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-donate.jpg)
 
-![Guardian subscription — $5/month recurring support until adoption](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-guardian.jpg)
+![Donation credited — the pet's shelter fund updates instantly](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-donate-thanks.jpg)
 
-![Simulated rewarded sponsor ad — 5 seconds, $0.10 to the pet's balance](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-sponsor-ad.jpg)
+![Gift marketplace — real products (toys, food) that ship to the shelter](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-marketplace.jpg)
+
+![Gift order — ships to the shelter, donor gets a photo report on hand-over](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-order.jpg)
+
+![Simulated rewarded sponsor ad — watching donates $0.10, paid by the sponsor](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-sponsor-ad.jpg)
 
 ![Reward credited — sponsor added $0.10 to the pet's balance](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-ad-reward.jpg)
 
-![Gift marketplace — real products shipped to the shelter with a photo report](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-marketplace.jpg)
+![Guardian subscription — $5/month recurring support until adoption](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-guardian.jpg)
+
+![Guardian circle — the pet's supporters meet on its wall](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-guardian-circle.jpg)
+
+![Guardian circle chat — say hi, the circle answers](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/shot-guardian-chat.jpg)
 
 ## Links
 
