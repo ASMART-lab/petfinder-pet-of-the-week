@@ -91,8 +91,56 @@ keeping an inference server alive.
   guaranteed visibility instead of competing for human attention.
 - Guardianship turns one-off pity donations into recurring shelter revenue —
   the metric shelters can actually plan with.
-- The same ranking can power email digests ("pets near you who keep being
-  skipped") and shelter dashboards at zero extra inference cost.
+- The same ranking already powers an email digest ("pets near you who keep
+  being skipped") and an embeddable shelter widget at zero extra inference
+  cost — see Distribution below.
+
+## Where the spotlight actually goes
+
+We audited who the weekly spotlight picks, using the exported model on all
+14,993 training listings (boost score = P(AdoptionSpeed 3–4), reproduced by
+`spotlight_analysis.py` in the repo):
+
+![Who gets the weekly spotlight — mean boost score by true adoption outcome, and spotlight share vs population share](https://asmart-lab.github.io/petfinder-pet-of-the-week/shots/chart-spotlight.svg)
+
+- Long-stayers (31+ days) score **1.2–1.4× higher** mean boost than same-day
+  pets — the model separates them on tabular features alone.
+- Pets that truly waited 31+ days are ~50% of all listings but take **85% of
+  the weekly spotlight** (top-100 boost score) — a 1.7× attention lift over a
+  popularity-style feed, exactly the inversion the project exists for.
+
+## Distribution: widget + weekly digest
+
+The spotlight only helps if people see it, so the same zero-cost stack ships
+it to where adopters already are:
+
+- **Embeddable widget** (`widget.js`, ~4 KB): any shelter or partner site adds
+  one `<script>` line and gets a self-contained "Pet of the Week" card
+  (shadow DOM, no cookies, no tracking). It fetches the same two static JSON
+  files, runs the boost model **in the visitor's browser**, and links to the
+  pet's donation page. A shelter can pin its own pet via `data-pet`.
+  Demo: [widget-demo.html](https://asmart-lab.github.io/petfinder-pet-of-the-week/widget-demo.html).
+- **Weekly email digest** (`digest.py`): renders a ready-to-send
+  table-based HTML email — "Pets near you who keep being skipped" — with the
+  top-5 long-stayers, boost scores and donate links. Runs as a cron job on a
+  free tier (GitHub Actions) and sends via any email API's free tier, so it
+  still costs the shelter **$0/month**.
+  Sample: [digest-sample.html](https://asmart-lab.github.io/petfinder-pet-of-the-week/digest-sample.html).
+
+## Fairness audit
+
+We checked whether the spotlight systematically favors certain groups
+(`spotlight_analysis.py`, results in `fairness-audit.json`):
+
+- **By breed:** Mixed Breed pets are 39.5% of listings but 68% of the
+  spotlight — the model counteracts the usual purebred bias rather than
+  amplifying it. Popular "fashionable" breeds (Persian, Shih Tzu, Poodle,
+  Golden Retriever, 0.3–0.36 mean boost) get almost zero spotlight picks.
+- **By state:** Kuala Lumpur gets spotlight share proportional to its
+  listings (25.7% → 28%), but Selangor is underrepresented (58.1% → 28%)
+  and small states (Pahang, Terengganu, Sabah, Kelantan) get zero picks in a
+  pure top-100. **Next step:** a weekly rotation with per-state quotas so
+  geography caps attention, not determines it.
 
 ## Limitations & next steps
 
@@ -100,8 +148,8 @@ keeping an inference server alive.
   photos) and text embeddings would likely lift QWK, at the cost of a heavier
   bundle — a size/quality tradeoff we can revisit with quantization.
 - No real shelter onboarding or payment KYC in the demo.
-- Fairness check worth doing: boost score by breed/state to make sure the
-  spotlight doesn't systematically favor certain groups.
+- Fairness: add per-state rotation quotas (see audit above) and repeat the
+  audit after every retrain — it is a one-command script, so it can run in CI.
 
 ## Screenshots
 

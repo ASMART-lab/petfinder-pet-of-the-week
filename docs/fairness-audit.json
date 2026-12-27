@@ -1,0 +1,195 @@
+{
+  "by_breed": [
+    {
+      "group": "Mixed Breed",
+      "n": 5927,
+      "mean_boost": 0.575,
+      "pop_share": 0.3953,
+      "spotlight_share": 0.68
+    },
+    {
+      "group": "Domestic Short Hair",
+      "n": 3634,
+      "mean_boost": 0.476,
+      "pop_share": 0.2424,
+      "spotlight_share": 0.13
+    },
+    {
+      "group": "Domestic Medium Hair",
+      "n": 1258,
+      "mean_boost": 0.428,
+      "pop_share": 0.0839,
+      "spotlight_share": 0.03
+    },
+    {
+      "group": "Tabby",
+      "n": 342,
+      "mean_boost": 0.453,
+      "pop_share": 0.0228,
+      "spotlight_share": 0.01
+    },
+    {
+      "group": "Domestic Long Hair",
+      "n": 296,
+      "mean_boost": 0.361,
+      "pop_share": 0.0197,
+      "spotlight_share": 0.01
+    },
+    {
+      "group": "Siamese",
+      "n": 264,
+      "mean_boost": 0.347,
+      "pop_share": 0.0176,
+      "spotlight_share": 0.02
+    },
+    {
+      "group": "Persian",
+      "n": 221,
+      "mean_boost": 0.331,
+      "pop_share": 0.0147,
+      "spotlight_share": 0.0
+    },
+    {
+      "group": "Labrador Retriever",
+      "n": 205,
+      "mean_boost": 0.465,
+      "pop_share": 0.0137,
+      "spotlight_share": 0.01
+    },
+    {
+      "group": "Shih Tzu",
+      "n": 190,
+      "mean_boost": 0.332,
+      "pop_share": 0.0127,
+      "spotlight_share": 0.0
+    },
+    {
+      "group": "Poodle",
+      "n": 167,
+      "mean_boost": 0.332,
+      "pop_share": 0.0111,
+      "spotlight_share": 0.0
+    },
+    {
+      "group": "Terrier",
+      "n": 162,
+      "mean_boost": 0.517,
+      "pop_share": 0.0108,
+      "spotlight_share": 0.01
+    },
+    {
+      "group": "Golden Retriever",
+      "n": 151,
+      "mean_boost": 0.364,
+      "pop_share": 0.0101,
+      "spotlight_share": 0.0
+    },
+    {
+      "group": "Calico",
+      "n": 105,
+      "mean_boost": 0.556,
+      "pop_share": 0.007,
+      "spotlight_share": 0.02
+    }
+  ],
+  "by_state": [
+    {
+      "group": "Selangor",
+      "n": 8714,
+      "mean_boost": 0.477,
+      "pop_share": 0.5812,
+      "spotlight_share": 0.28
+    },
+    {
+      "group": "Kuala Lumpur",
+      "n": 3845,
+      "mean_boost": 0.5,
+      "pop_share": 0.2565,
+      "spotlight_share": 0.28
+    },
+    {
+      "group": "Pulau Pinang",
+      "n": 843,
+      "mean_boost": 0.589,
+      "pop_share": 0.0562,
+      "spotlight_share": 0.16
+    },
+    {
+      "group": "Johor",
+      "n": 507,
+      "mean_boost": 0.466,
+      "pop_share": 0.0338,
+      "spotlight_share": 0.01
+    },
+    {
+      "group": "Perak",
+      "n": 420,
+      "mean_boost": 0.613,
+      "pop_share": 0.028,
+      "spotlight_share": 0.06
+    },
+    {
+      "group": "Negeri Sembilan",
+      "n": 253,
+      "mean_boost": 0.593,
+      "pop_share": 0.0169,
+      "spotlight_share": 0.09
+    },
+    {
+      "group": "Melaka",
+      "n": 137,
+      "mean_boost": 0.672,
+      "pop_share": 0.0091,
+      "spotlight_share": 0.09
+    },
+    {
+      "group": "Kedah",
+      "n": 110,
+      "mean_boost": 0.534,
+      "pop_share": 0.0073,
+      "spotlight_share": 0.01
+    },
+    {
+      "group": "Pahang",
+      "n": 85,
+      "mean_boost": 0.465,
+      "pop_share": 0.0057,
+      "spotlight_share": 0.0
+    },
+    {
+      "group": "Terengganu",
+      "n": 26,
+      "mean_boost": 0.549,
+      "pop_share": 0.0017,
+      "spotlight_share": 0.0
+    },
+    {
+      "group": "Sabah",
+      "n": 22,
+      "mean_boost": 0.556,
+      "pop_share": 0.0015,
+      "spotlight_share": 0.0
+    },
+    {
+      "group": "Kelantan",
+      "n": 15,
+      "mean_boost": 0.521,
+      "pop_share": 0.001,
+      "spotlight_share": 0.0
+    },
+    {
+      "group": "Sarawak",
+      "n": 13,
+      "mean_boost": 0.743,
+      "pop_share": 0.0009,
+      "spotlight_share": 0.02
+    },
+    {
+      "group": "Labuan",
+      "n": 3,
+      "mean_boost": 0.507,
+      "pop_share": 0.0002,
+      "spotlight_share": 0.0
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Widget demo — Pet of the Week</title>
+<style>
+  body{font-family:system-ui,Segoe UI,Arial,sans-serif;max-width:760px;
+       margin:24px auto;padding:0 16px;color:#1a1a2e}
+  code{background:#f0f0f0;padding:2px 5px;border-radius:4px;font-size:13px}
+  pre{background:#f7f7f9;border:1px solid #e3e3e3;border-radius:8px;
+      padding:12px;overflow-x:auto;font-size:13px}
+  .row{display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start}
+</style>
+</head>
+<body>
+<h1>Embeddable “Pet of the Week” widget</h1>
+<p>Any shelter or partner site can add the spotlight card with one line of HTML —
+no build step, no cookies, no tracking. The widget fetches two static JSON files,
+runs the boost-score model in the visitor’s browser, and links back to the
+donation page.</p>
+
+<pre>&lt;script src="https://asmart-lab.github.io/petfinder-pet-of-the-week/widget.js"
+        defer&gt;&lt;/script&gt;</pre>
+
+<p>Optional <code>data-pet="PetID"</code> attribute pins a specific pet
+(right card below); without it the widget shows the current top boost score
+(left card).</p>
+
+<div class="row">
+  <div>
+    <h2>Auto (top boost score)</h2>
+    <script src="widget.js" defer></script>
+  </div>
+  <div id="pinned">
+    <h2>Pinned pet</h2>
+  </div>
+</div>
+
+<script>
+  // Pin the second-highest boost pet for the demo once data is available.
+  fetch('pets.json').then(r => r.json()).then(function (pets) {
+    var s = document.createElement('script');
+    s.src = 'widget.js';
+    s.setAttribute('data-pet', pets[1].PetID);
+    document.getElementById('pinned').appendChild(s);
+  });
+</script>
+</body>
+</html>

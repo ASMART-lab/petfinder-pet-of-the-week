@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="960" height="420" fill="#ffffff" rx="8"/>
+<text x="480.0" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a2e">Who gets the weekly spotlight — popularity vs boost score</text>
+<text x="40" y="54" font-size="13" font-weight="600" fill="#444">A · Mean boost score by true adoption outcome</text>
+<rect x="55.2" y="176.2" width="49.6" height="173.8" fill="#9fd3a8" rx="3"/>
+<text x="80.0" y="170.2" text-anchor="middle" font-size="12" font-weight="600" fill="#333">0.41</text>
+<text x="80.0" y="366" text-anchor="middle" font-size="10.5" fill="#555">same day</text>
+<rect x="135.2" y="172.1" width="49.6" height="177.9" fill="#9fd3a8" rx="3"/>
+<text x="160.0" y="166.1" text-anchor="middle" font-size="12" font-weight="600" fill="#333">0.42</text>
+<text x="160.0" y="366" text-anchor="middle" font-size="10.5" fill="#555">1–7 days</text>
+<rect x="215.2" y="153.1" width="49.6" height="196.9" fill="#e8c469" rx="3"/>
+<text x="240.0" y="147.1" text-anchor="middle" font-size="12" font-weight="600" fill="#333">0.47</text>
+<text x="240.0" y="366" text-anchor="middle" font-size="10.5" fill="#555">8–30 days</text>
+<rect x="295.2" y="135.5" width="49.6" height="214.5" fill="#e07a5f" rx="3"/>
+<text x="320.0" y="129.5" text-anchor="middle" font-size="12" font-weight="600" fill="#333">0.51</text>
+<text x="320.0" y="366" text-anchor="middle" font-size="10.5" fill="#555">31–90 days</text>
+<rect x="375.2" y="106.5" width="49.6" height="243.5" fill="#c0392b" rx="3"/>
+<text x="400.0" y="100.5" text-anchor="middle" font-size="12" font-weight="600" fill="#333">0.58</text>
+<text x="400.0" y="366" text-anchor="middle" font-size="10.5" fill="#555">100+ days</text>
+<line x1="40" y1="350" x2="440" y2="350" stroke="#999"/>
+<text x="40" y="390" font-size="11" fill="#666">Long-stayers (31+ days) score 1.2–1.4× higher than same-day pets</text>
+<text x="520" y="54" font-size="13" font-weight="600" fill="#444">B · Share of the weekly spotlight (top-100 boost score)</text>
+<rect x="535.2" y="339.8" width="24.0" height="10.2" fill="#b8c4d4" rx="2"/>
+<text x="547.2" y="335.8" text-anchor="middle" font-size="10" fill="#333">3%</text>
+<rect x="559.2" y="350.0" width="24.0" height="0.0" fill="#2d6a4f" rx="2"/>
+<text x="571.2" y="346.0" text-anchor="middle" font-size="10" fill="#333">0%</text>
+<text x="559.2" y="366" text-anchor="middle" font-size="10.5" fill="#555">same day</text>
+<rect x="615.2" y="272.8" width="24.0" height="77.2" fill="#b8c4d4" rx="2"/>
+<text x="627.2" y="268.8" text-anchor="middle" font-size="10" fill="#333">21%</text>
+<rect x="639.2" y="323.8" width="24.0" height="26.2" fill="#2d6a4f" rx="2"/>
+<text x="651.2" y="319.8" text-anchor="middle" font-size="10" fill="#333">7%</text>
+<text x="639.2" y="366" text-anchor="middle" font-size="10.5" fill="#555">1–7 days</text>
+<rect x="695.2" y="249.1" width="24.0" height="100.9" fill="#b8c4d4" rx="2"/>
+<text x="707.2" y="245.1" text-anchor="middle" font-size="10" fill="#333">27%</text>
+<rect x="719.2" y="320.0" width="24.0" height="30.0" fill="#2d6a4f" rx="2"/>
+<text x="731.2" y="316.0" text-anchor="middle" font-size="10" fill="#333">8%</text>
+<text x="719.2" y="366" text-anchor="middle" font-size="10.5" fill="#555">8–30 days</text>
+<rect x="775.2" y="268.6" width="24.0" height="81.4" fill="#b8c4d4" rx="2"/>
+<text x="787.2" y="264.6" text-anchor="middle" font-size="10" fill="#333">22%</text>
+<rect x="799.2" y="275.1" width="24.0" height="74.9" fill="#2d6a4f" rx="2"/>
+<text x="811.2" y="271.1" text-anchor="middle" font-size="10" fill="#333">20%</text>
+<text x="799.2" y="366" text-anchor="middle" font-size="10.5" fill="#555">31–90 days</text>
+<rect x="855.2" y="245.1" width="24.0" height="104.9" fill="#b8c4d4" rx="2"/>
+<text x="867.2" y="241.1" text-anchor="middle" font-size="10" fill="#333">28%</text>
+<rect x="879.2" y="106.5" width="24.0" height="243.5" fill="#2d6a4f" rx="2"/>
+<text x="891.2" y="102.5" text-anchor="middle" font-size="10" fill="#333">65%</text>
+<text x="879.2" y="366" text-anchor="middle" font-size="10.5" fill="#555">100+ days</text>
+<line x1="520" y1="350" x2="920" y2="350" stroke="#999"/>
+<rect x="530" y="380" width="10" height="10" fill="#b8c4d4"/>
+<text x="546" y="389" font-size="11" fill="#555">share of all listings</text>
+<rect x="680" y="380" width="10" height="10" fill="#2d6a4f"/>
+<text x="696" y="389" font-size="11" fill="#555">share of weekly spotlight</text>
+</svg>
