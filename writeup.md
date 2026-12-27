@@ -56,13 +56,32 @@ verified to match the Python model to the 3rd decimal. Pet photos in the demo
 are freely licensed images from Wikimedia Commons (credits file included),
 since the dataset ships no photos.
 
-## Operating cost (per 1,000 users)
+## Budget Deployment Award: what it costs a shelter to run this
+
+We built Pet of the Week specifically so that a shelter with **zero budget,
+zero DevOps and zero GPU** can deploy it today: fork the repo, enable GitHub
+Pages, done. Our claim to the Budget Deployment Award in one table:
+
+| Cost item | Typical AI pet app | Pet of the Week |
+| --- | --- | --- |
+| Model hosting (GPU / inference API) | $50–500 / month | **$0** — inference runs client-side in the adopter's browser (45 KB `model.json`, verified to match the Python model to the 3rd decimal) |
+| Backend / app servers | $20–100 / month | **$0** — static site on GitHub Pages, no server code at all |
+| Database | $10–50 / month | **$0** — the model and the ranked pet list ship as static JSON with the page |
+| ML pipeline / retraining | engineer time + cloud credits | **$0** — one Kaggle Notebook, retrain = re-run on free Kaggle compute |
+| **Fixed monthly burn for the shelter** | **$100–650 / month before a single donation** | **$0 / month** — the only cost is the ~3% payment fee, and only when money actually moves |
+
+In other words: our operating cost is not "low", it is **zero by
+architecture**. Every dollar a donor gives goes to the shelter instead of
+keeping an inference server alive — which is exactly what the Budget
+Deployment Award is meant to reward.
+
+## Operating economics (per 1,000 users)
 
 - Hosting: GitHub Pages — **$0**
 - Inference: in the user's browser — **$0**
 - Payment fees only when money actually moves (~3% of donations, paid out of
   the donation flow)
-- Total: **~$0–2 / 1,000 users** vs expected revenue at 1–3% donate conversion
+- Total: **~$0 / month fixed** vs expected revenue at 1–3% donate conversion
   × $5 average = **$50–150 / 1,000 users**, plus sponsor ad views
   (~$10–30 CPM on rewarded video) and marketplace margin on gifts.
   The unit economics work from day one.
