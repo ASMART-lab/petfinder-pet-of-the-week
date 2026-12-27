@@ -200,4 +200,4 @@ We checked whether the spotlight systematically favors certain groups
 - Live demo: https://asmart-lab.github.io/petfinder-pet-of-the-week/
 - Code: https://github.com/ASMART-lab/petfinder-pet-of-the-week
 - Notebook: https://www.kaggle.com/code/andreynztcore/petfinder-pet-of-the-week
-- Video: https://youtu.be/VkrfatwJeQg
+- Video: https://youtube.com/shorts/h36PRdkYIgA
