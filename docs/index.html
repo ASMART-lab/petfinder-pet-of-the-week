@@ -150,6 +150,30 @@
              background:linear-gradient(90deg,#ffd166,#ff8a3d); transition:width .2s linear; }
 
   .mkt { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-bottom:12px; }
+
+  /* guardian circle */
+  .avstack { display:flex; align-items:center; margin:10px 0 4px; }
+  .avatar { width:36px; height:36px; border-radius:50%; color:#fff; font-size:.72rem;
+            font-weight:700; display:flex; align-items:center; justify-content:center;
+            border:2px solid #fff; margin-left:-10px; flex-shrink:0; }
+  .avatar:first-child { margin-left:0; }
+  .avmore { margin-left:8px; font-size:.78rem; color:var(--dim); font-weight:600; }
+  .wall { margin:14px 0; max-height:300px; overflow-y:auto; display:flex;
+          flex-direction:column; gap:10px; }
+  .msg { display:flex; gap:8px; align-items:flex-start; }
+  .msg .avatar { width:28px; height:28px; font-size:.6rem; margin-left:0; }
+  .msg .bubble { background:#f2f3f7; border-radius:14px; padding:8px 12px;
+                 font-size:.82rem; max-width:80%; }
+  .msg .who { font-size:.66rem; font-weight:700; color:var(--violet);
+              display:block; margin-bottom:1px; }
+  .msg.mine { flex-direction:row-reverse; }
+  .msg.mine .bubble { background:#efecfd; }
+  .msg.mine .who { color:var(--dim); }
+  .chatform { display:flex; gap:8px; }
+  .chatform input { flex:1; border:2px solid #e4e6ec; border-radius:999px;
+                    padding:10px 16px; font:.85rem "Poppins",sans-serif; outline:none; }
+  .chatform input:focus { border-color:var(--violet); }
+  .chatform button { padding:10px 20px; }
   .prod { border:2px solid #eef0f4; border-radius:16px; overflow:hidden; background:#fff;
           display:flex; flex-direction:column; }
   .prod img { width:100%; display:block; background:#f4f5f8; }

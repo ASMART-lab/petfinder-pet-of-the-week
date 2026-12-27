@@ -91,6 +91,9 @@ keeping an inference server alive.
   guaranteed visibility instead of competing for human attention.
 - Guardianship turns one-off pity donations into recurring shelter revenue —
   the metric shelters can actually plan with.
+- Every pet becomes a **guardian circle** — supporters of the same animal
+  meet, chat and coordinate; the pet is the social glue that brings people
+  together (see Community below).
 - The same ranking already powers an email digest ("pets near you who keep
   being skipped") and an embeddable shelter widget at zero extra inference
   cost — see Distribution below.
@@ -126,6 +129,21 @@ it to where adopters already are:
   free tier (GitHub Actions) and sends via any email API's free tier, so it
   still costs the shelter **$0/month**.
   Sample: [digest-sample.html](https://asmart-lab.github.io/petfinder-pet-of-the-week/digest-sample.html).
+
+## Community: the pet as social glue
+
+One pet rarely has one supporter — it has a crowd. Pet of the Week turns that
+crowd into a **guardian circle**: everyone who donates, subscribes or sponsors
+a pet joins its circle and can meet the others — chat on the pet's wall,
+coordinate shelter visits, split gift purchases, share updates. The pet
+becomes the connecting link: people arrive for the animal and stay for each
+other. Circles are designed to outlive the adoption — when the pet finds a
+home, the friends it brought together stay and pick the next long-stayer.
+
+The demo implements the full circle client-side: per-pet member list, comment
+wall with simulated replies, join-on-subscribe. In production the wall runs on
+a free-tier realtime backend (Firebase/Supabase), so even the social layer
+keeps the shelter's bill at **$0/month**.
 
 ## Fairness audit
 

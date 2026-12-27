@@ -132,6 +132,7 @@ function renderHero(pet, probs) {
       <div class="btnrow">
         <button class="btn dark" onclick="openDonate('${pet.PetID}')">Donate</button>
         <button class="btn ghost" onclick="openGuardian('${pet.PetID}')">Guardian · $5/mo</button>
+        <button class="btn ghost" onclick="openCircle('${pet.PetID}')">Guardian circle</button>
       </div>
     </div>
     ${photoImg(pet, "ph")}`;
@@ -193,6 +194,8 @@ window.openDonate = function (petId, notice = "") {
       <button class="btn grad wfull" onclick="pay('${pet.PetID}')">Pay $<span id="payAmt">5</span> (simulated)</button>
       <button class="btn grad wfull" style="background:linear-gradient(135deg,#ff8a3d,#ffb347)"
               onclick="openMarket('${pet.PetID}')">${IC.gift} Treat ${esc(pet.Name)} — gift marketplace</button>
+      <button class="btn ghost light wfull"
+              onclick="openCircle('${pet.PetID}')">Guardian circle — meet ${esc(pet.Name)}'s supporters</button>
       <button class="btn ghost light wfull"
               onclick="watchAd('${pet.PetID}')">${IC.play} Watch a sponsor ad · +$0.10 to ${esc(pet.Name)}</button>
       <button class="btn ghost light wfull" onclick="closeModal()">Cancel</button>
@@ -345,8 +348,133 @@ window.openGuardian = function (petId) {
 window.subscribe = function (petId) {
   state.guardians += 1;
   localStorage.setItem("pow_guardians", state.guardians);
+  joinCircle(petId);
   renderStats();
-  openDonate(petId, `You're a guardian of ${esc(petName(petId))} now — $5/mo (simulated).`);
+  openCircle(petId, `You're a guardian of ${esc(petName(petId))} now — $5/mo (simulated). ` +
+    `Welcome to the circle!`);
+};
+
+/* ---------- guardian circle: the pet as social glue (simulated) ----------
+   Every pet has a circle of guardians/sponsors who can meet each other,
+   chat and coordinate. Demo: circle members and the first messages are
+   seeded deterministically per pet; user messages live in localStorage;
+   a simulated circle-mate replies after you post. In production this is a
+   free-tier realtime backend (Firebase/Supabase) — still $0/month. */
+const CIRCLE_NAMES = ["Mei Ling", "Arun", "Sarah", "Raj", "Aisha", "Daniel",
+  "Priya", "Wei", "Fatima", "Kumar", "Jess", "Hafiz"];
+const CIRCLE_SEEDS = [
+  n => `Following ${n} since last month — the weekly photo updates make my day`,
+  n => `Does anyone know if ${n} gets along with cats? Asking for a friend`,
+  n => `Just set up my $5/mo for ${n}. Who else is in?`,
+  n => `The shelter says ${n} finally warmed up to the volunteers. Progress!`,
+  n => `I'm visiting the shelter this weekend — can bring treats for ${n}`,
+  n => `Shared ${n}'s page with my coworkers, two of them joined the circle today`,
+];
+const CIRCLE_REPLIES = [
+  n => `Welcome to ${n}'s circle! 🐾`,
+  () => `Great to see the circle growing!`,
+  n => `${n} says hi (well, the shelter staff does 😄)`,
+  () => `We should organize a group visit to the shelter sometime`,
+  () => `Every new guardian here means real food on a real bowl. Thank you!`,
+];
+
+let wall = JSON.parse(localStorage.getItem("pow_wall") || "{}");
+let circles = JSON.parse(localStorage.getItem("pow_circles") || "{}");
+let replyTimer = null;
+
+function petHash(petId) {
+  let h = 0;
+  for (const ch of String(petId)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return h;
+}
+
+function circleMembers(petId) {
+  const h = petHash(petId);
+  const n = 2 + (h % 4);
+  const members = [];
+  for (let i = 0; i < n; i++)
+    members.push(CIRCLE_NAMES[(h + i * 5) % CIRCLE_NAMES.length]);
+  return members;
+}
+
+function seedMessages(pet) {
+  const h = petHash(pet.PetID);
+  const members = circleMembers(pet.PetID);
+  return [0, 1].map(i => ({
+    who: members[(h + i) % members.length],
+    text: CIRCLE_SEEDS[(h + i * 3) % CIRCLE_SEEDS.length](pet.Name),
+  }));
+}
+
+function avatarHtml(name) {
+  const bg = AVATAR_BG[name.length % AVATAR_BG.length];
+  const initials = name.split(" ").map(w => w[0]).join("").slice(0, 2).toUpperCase();
+  return `<span class="avatar" style="background:${bg}">${initials}</span>`;
+}
+
+function joinCircle(petId) {
+  circles[petId] = true;
+  localStorage.setItem("pow_circles", JSON.stringify(circles));
+}
+
+window.openCircle = function (petId, notice = "") {
+  const pet = PETS.find(p => p.PetID === petId);
+  const members = circleMembers(petId);
+  const joined = !!circles[petId];
+  const msgs = seedMessages(pet).concat(wall[petId] || []);
+  $("modal").classList.remove("wide");
+  $("modal").innerHTML = `
+    ${notice ? `<div class="adok">${notice}</div>` : ""}
+    <h3>${esc(pet.Name)}'s guardian circle</h3>
+    <div class="sub">${members.length + (joined ? 1 : 0)} guardians · one shared cause — and new friends</div>
+    <div class="avstack">
+      ${members.map(avatarHtml).join("")}
+      ${joined ? avatarHtml("You") : ""}
+      <span class="avmore">${joined ? "you're in!" : "join them"}</span>
+    </div>
+    <div class="wall" id="wall">
+      ${msgs.map(m => `
+        <div class="msg ${m.who === "You" ? "mine" : ""}">
+          ${avatarHtml(m.who)}
+          <div class="bubble"><span class="who">${esc(m.who)}</span>${esc(m.text)}</div>
+        </div>`).join("")}
+    </div>
+    <div class="chatform">
+      <input id="chatIn" maxlength="200" placeholder="Say hi to the circle…"
+             onkeydown="if(event.key==='Enter')postMsg('${petId}')">
+      <button class="btn grad" onclick="postMsg('${petId}')">Post</button>
+    </div>
+    ${joined ? "" : `<button class="btn ghost light wfull" onclick="joinFromCircle('${petId}')">
+      Join the circle as a guardian · $5/mo (simulated)</button>`}
+    <button class="btn ghost light wfull" onclick="openDonate('${petId}')">${IC.back} Back to ${esc(pet.Name)}</button>
+    <p class="note">Simulated community — messages stay in your browser. In production:
+    free-tier realtime backend (Firebase/Supabase), moderation, and circles that
+    outlive the adoption — people stay friends after ${esc(pet.Name)} finds a home.</p>`;
+  $("modalBg").classList.add("open");
+  const w = $("wall");
+  if (w) w.scrollTop = w.scrollHeight;
+};
+
+window.joinFromCircle = function (petId) { openGuardian(petId); };
+
+window.postMsg = function (petId) {
+  const input = $("chatIn");
+  const text = (input.value || "").trim();
+  if (!text) return;
+  wall[petId] = wall[petId] || [];
+  wall[petId].push({ who: "You", text });
+  localStorage.setItem("pow_wall", JSON.stringify(wall));
+  openCircle(petId);
+  clearTimeout(replyTimer);
+  replyTimer = setTimeout(() => {
+    const pet = PETS.find(p => p.PetID === petId);
+    const members = circleMembers(petId);
+    const who = members[(wall[petId].length + petHash(petId)) % members.length];
+    const tpl = CIRCLE_REPLIES[(wall[petId].length + petHash(petId)) % CIRCLE_REPLIES.length];
+    wall[petId].push({ who, text: tpl(pet.Name) });
+    localStorage.setItem("pow_wall", JSON.stringify(wall));
+    if ($("wall")) openCircle(petId);
+  }, 2200);
 };
 
 window.closeModal = () => { clearInterval(adTimer); $("modalBg").classList.remove("open"); };
