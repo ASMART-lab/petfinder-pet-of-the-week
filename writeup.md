@@ -56,11 +56,11 @@ verified to match the Python model to the 3rd decimal. Pet photos in the demo
 are freely licensed images from Wikimedia Commons (credits file included),
 since the dataset ships no photos.
 
-## Budget Deployment Award: what it costs a shelter to run this
+## What it costs a shelter to run this
 
 We built Pet of the Week specifically so that a shelter with **zero budget,
 zero DevOps and zero GPU** can deploy it today: fork the repo, enable GitHub
-Pages, done. Our claim to the Budget Deployment Award in one table:
+Pages, done.
 
 | Cost item | Typical AI pet app | Pet of the Week |
 | --- | --- | --- |
@@ -72,8 +72,7 @@ Pages, done. Our claim to the Budget Deployment Award in one table:
 
 In other words: our operating cost is not "low", it is **zero by
 architecture**. Every dollar a donor gives goes to the shelter instead of
-keeping an inference server alive — which is exactly what the Budget
-Deployment Award is meant to reward.
+keeping an inference server alive.
 
 ## Operating economics (per 1,000 users)
 
