@@ -23,6 +23,8 @@ const IC = {
   back: `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
     stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px">
     <path d="M15 5l-7 7 7 7"/></svg>`,
+  send: `<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+    <path d="M3.4 20.2 21.8 12 3.4 3.8l2.6 6.7L15 12l-9 1.5-2.6 6.7z"/></svg>`,
 };
 
 const AVATAR_BG = ["#3d5a80", "#5a3d80", "#3d8062", "#805a3d", "#803d5a", "#5a803d"];
@@ -441,8 +443,11 @@ window.openCircle = function (petId, notice = "") {
     </div>
     <div class="chatform">
       <input id="chatIn" maxlength="200" placeholder="Say hi to the circle…"
+             aria-label="Message to the guardian circle"
+             oninput="$('sendBtn').disabled=!this.value.trim()"
              onkeydown="if(event.key==='Enter')postMsg('${petId}')">
-      <button class="btn grad" onclick="postMsg('${petId}')">Post</button>
+      <button class="sendbtn" id="sendBtn" disabled aria-label="Send message"
+              onclick="postMsg('${petId}')">${IC.send}</button>
     </div>
     ${joined ? "" : `<button class="btn ghost light wfull" onclick="joinFromCircle('${petId}')">
       Join the circle as a guardian · $5/mo (simulated)</button>`}
